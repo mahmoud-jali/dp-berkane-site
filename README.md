@@ -7,8 +7,13 @@ Maquette de site web pour la Direction Provinciale de l'Éducation Nationale, du
 ## Contenu
 
 - `index.html` : structure et contenu des pages
-- `style.css` : mise en forme (responsive)
-- `script.js` : fil d'actualité défilant, actualités filtrables, annuaire des établissements, compteurs, formulaire de démonstration
+- `style.css` : mise en forme « moderne et épurée », bleu nuit et or (responsive)
+- `script.js` : bilingue français / arabe, fil d'actualité défilant, actualités filtrables, annuaire des établissements, compteurs, formulaire de démonstration
+- `images/` : photo de la place de la Clémentine (DimaCharq, Wikimedia Commons, CC BY-SA 3.0)
+
+Ajouter `?lang=ar` à l'adresse ouvre directement la version arabe.
+
+La première version du site reste disponible dans l'historique Git (commit « Version 1 »).
 
 ## Utilisation
 
