@@ -46,6 +46,12 @@ a:hover { text-decoration: underline; }
 .btn-outline:hover { background: #fff; color: var(--primary); }
 .btn-small { padding: .45rem 1rem; color: #fff !important; }
 
+/* Bandeau maquette */
+.demo-banner {
+  background: #fde68a; color: #5c3d00; text-align: center;
+  font-size: .85rem; font-weight: 600; padding: .45rem 16px;
+}
+
 /* Top bar */
 .topbar { background: var(--primary-dark); color: #dfe9e3; font-size: .85rem; }
 .topbar-inner { display: flex; gap: 1.5rem; padding: .4rem 0; flex-wrap: wrap; }
