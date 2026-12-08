@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,16 +13,16 @@
 <body>
 
   <!-- Avertissement maquette -->
-  <div class="demo-banner" role="note">
+  <div class="demo-banner" role="note" data-i18n="demo">
     ⚠️ Maquette non officielle – site d'exemple. Les informations, chiffres et coordonnées sont fictifs.
   </div>
 
   <!-- Barre supérieure -->
   <div class="topbar">
     <div class="container topbar-inner">
-      <span>📞 05 36 XX XX XX</span>
-      <span>✉️ contact@dp-berkane.example.ma</span>
-      <span class="ar" lang="ar" dir="rtl">المديرية الإقليمية لبركان</span>
+      <span dir="ltr">📞 05 36 XX XX XX</span>
+      <span dir="ltr">✉️ contact@dp-berkane.example.ma</span>
+      <span class="topbar-alt" data-i18n="topbarAlt">المديرية الإقليمية لبركان</span>
     </div>
   </div>
 
@@ -30,32 +30,33 @@
   <header class="header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="logo" aria-hidden="true">DP</span>
+        <span class="logo" aria-hidden="true" data-i18n="logo">DP</span>
         <span class="brand-text">
-          <strong>Direction Provinciale de Berkane</strong>
-          <small>Éducation Nationale, Préscolaire et Sports</small>
+          <strong data-i18n="brandTitle">Direction Provinciale de Berkane</strong>
+          <small data-i18n="brandSub">Éducation Nationale, Préscolaire et Sports</small>
         </span>
       </a>
-      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="#accueil">Accueil</a>
-        <a href="#direction">La Direction</a>
-        <a href="#actualites">Actualités</a>
-        <a href="#services">Services</a>
-        <a href="#etablissements">Établissements</a>
-        <a href="#contact" class="btn btn-small">Contact</a>
+        <a href="#accueil" data-i18n="navHome">Accueil</a>
+        <a href="#direction" data-i18n="navDir">La Direction</a>
+        <a href="#actualites" data-i18n="navNews">Actualités</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#etablissements" data-i18n="navSchools">Établissements</a>
+        <a href="#contact" class="btn btn-small" data-i18n="navContact">Contact</a>
       </nav>
+      <button class="lang-toggle" id="lang-toggle" type="button" lang="ar" aria-label="التبديل إلى العربية">عربي</button>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
   </header>
 
   <!-- Fil d'actualité défilant -->
   <div class="ticker" aria-label="Fil d'actualité">
     <div class="container ticker-inner">
-      <span class="ticker-label">📰 <span class="ticker-text">Flash info</span></span>
+      <span class="ticker-label">📰 <span class="ticker-text" data-i18n="tickerLabel">Flash info</span></span>
       <div class="ticker-viewport">
         <div class="ticker-track" id="ticker-track"></div>
       </div>
-      <button class="ticker-pause" id="ticker-pause" aria-label="Mettre en pause le fil d'actualité" aria-pressed="false">⏸</button>
+      <button class="ticker-pause" id="ticker-pause" aria-label="Pause" aria-pressed="false">⏸</button>
     </div>
   </div>
 
@@ -64,58 +65,61 @@
     <section class="hero" id="accueil">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Province de Berkane · Région de l'Oriental</p>
-          <h1>Une école de qualité pour tous les élèves de Berkane</h1>
-          <p class="lead">Informations, services en ligne, actualités et annuaire des établissements scolaires de la province.</p>
+          <p class="eyebrow" data-i18n="eyebrow">Province de Berkane · Région de l'Oriental</p>
+          <h1 data-i18n="heroTitle">Une école de qualité pour tous les élèves de Berkane</h1>
+          <p class="lead" data-i18n="heroLead">Informations, services en ligne, actualités et annuaire des établissements scolaires de la province.</p>
           <div class="hero-actions">
-            <a href="#services" class="btn">Services en ligne</a>
-            <a href="#actualites" class="btn btn-outline">Dernières actualités</a>
+            <a href="#services" class="btn" data-i18n="heroBtn1">Services en ligne</a>
+            <a href="#actualites" class="btn btn-outline" data-i18n="heroBtn2">Dernières actualités</a>
           </div>
         </div>
         <div class="hero-card">
-          <h2>Accès rapide</h2>
+          <h2 data-i18n="quickTitle">Accès rapide</h2>
           <ul class="quick-links">
-            <li><a href="#services">🎓 Résultats des examens</a></li>
-            <li><a href="#services">📝 Inscriptions scolaires</a></li>
-            <li><a href="#services">📅 Calendrier scolaire</a></li>
-            <li><a href="#services">💼 Concours & recrutement</a></li>
-            <li><a href="#contact">📨 Réclamations</a></li>
+            <li><a href="#services" data-i18n="q1">🎓 Résultats des examens</a></li>
+            <li><a href="#services" data-i18n="q2">📝 Inscriptions scolaires</a></li>
+            <li><a href="#services" data-i18n="q3">📅 Calendrier scolaire</a></li>
+            <li><a href="#services" data-i18n="q4">💼 Concours & recrutement</a></li>
+            <li><a href="#contact" data-i18n="q5">📨 Réclamations</a></li>
           </ul>
         </div>
       </div>
+      <p class="hero-credit"><span data-i18n="credit">Photo : Berkane, place de la Clémentine — DimaCharq,</span>
+        <a href="https://commons.wikimedia.org/wiki/File:Berkane_letchina.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
     </section>
 
     <!-- Chiffres -->
     <section class="stats" aria-label="Chiffres clés">
       <div class="container stats-grid">
-        <div class="stat"><span class="num" data-target="180">0</span><span class="label">Établissements</span></div>
-        <div class="stat"><span class="num" data-target="65000">0</span><span class="label">Élèves</span></div>
-        <div class="stat"><span class="num" data-target="3200">0</span><span class="label">Enseignants</span></div>
-        <div class="stat"><span class="num" data-target="16">0</span><span class="label">Communes</span></div>
+        <div class="stat"><span class="num" data-target="180">0</span><span class="label" data-i18n="st1">Établissements</span></div>
+        <div class="stat"><span class="num" data-target="65000">0</span><span class="label" data-i18n="st2">Élèves</span></div>
+        <div class="stat"><span class="num" data-target="3200">0</span><span class="label" data-i18n="st3">Enseignants</span></div>
+        <div class="stat"><span class="num" data-target="16">0</span><span class="label" data-i18n="st4">Communes</span></div>
       </div>
-      <p class="container note">* Chiffres fictifs à titre d'exemple.</p>
+      <p class="container note" data-i18n="stNote">* Chiffres fictifs à titre d'exemple.</p>
     </section>
 
     <!-- La Direction -->
     <section class="section" id="direction">
       <div class="container two-cols">
         <div>
-          <h2 class="section-title">La Direction Provinciale</h2>
-          <p>La Direction Provinciale de Berkane, relevant de l'Académie Régionale d'Éducation et de Formation (AREF) de l'Oriental, met en œuvre la politique éducative nationale à l'échelle de la province.</p>
-          <p>Elle assure le pilotage, l'encadrement et le suivi des établissements du préscolaire, du primaire, du secondaire collégial et qualifiant.</p>
+          <h2 class="section-title" data-i18n="dirTitle">La Direction Provinciale</h2>
+          <p data-i18n="dirP1">La Direction Provinciale de Berkane, relevant de l'Académie Régionale d'Éducation et de Formation (AREF) de l'Oriental, met en œuvre la politique éducative nationale à l'échelle de la province.</p>
+          <p data-i18n="dirP2">Elle assure le pilotage, l'encadrement et le suivi des établissements du préscolaire, du primaire, du secondaire collégial et qualifiant.</p>
           <ul class="checks">
-            <li>Mise en œuvre de la feuille de route de la réforme 2022‑2026</li>
-            <li>Généralisation du préscolaire et lutte contre l'abandon scolaire</li>
-            <li>Développement du sport scolaire et des activités parascolaires</li>
-            <li>Accompagnement des enseignants et formation continue</li>
+            <li data-i18n="c1">Mise en œuvre de la feuille de route de la réforme 2022‑2026</li>
+            <li data-i18n="c2">Généralisation du préscolaire et lutte contre l'abandon scolaire</li>
+            <li data-i18n="c3">Développement du sport scolaire et des activités parascolaires</li>
+            <li data-i18n="c4">Accompagnement des enseignants et formation continue</li>
           </ul>
         </div>
         <div class="mot">
-          <h3>Mot du Directeur</h3>
-          <blockquote>
+          <h3 data-i18n="motTitle">Mot du Directeur</h3>
+          <blockquote data-i18n="motText">
             « Notre priorité est de garantir à chaque enfant de la province une école de qualité, inclusive et ouverte sur son environnement. »
           </blockquote>
-          <p class="sign">— Le Directeur Provincial</p>
+          <p class="sign" data-i18n="motSign">— Le Directeur Provincial</p>
         </div>
       </div>
     </section>
@@ -124,12 +128,12 @@
     <section class="section alt" id="actualites">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title">Actualités</h2>
+          <h2 class="section-title" data-i18n="newsTitle">Actualités</h2>
           <div class="filters" role="tablist">
-            <button class="filter active" data-filter="all">Tout</button>
-            <button class="filter" data-filter="examens">Examens</button>
-            <button class="filter" data-filter="activites">Activités</button>
-            <button class="filter" data-filter="annonces">Annonces</button>
+            <button class="filter active" data-filter="all" data-i18n="fAll">Tout</button>
+            <button class="filter" data-filter="examens" data-i18n="fExam">Examens</button>
+            <button class="filter" data-filter="activites" data-i18n="fAct">Activités</button>
+            <button class="filter" data-filter="annonces" data-i18n="fAnn">Annonces</button>
           </div>
         </div>
         <div class="cards" id="news"></div>
@@ -139,14 +143,14 @@
     <!-- Services -->
     <section class="section" id="services">
       <div class="container">
-        <h2 class="section-title">Services</h2>
+        <h2 class="section-title" data-i18n="srvTitle">Services</h2>
         <div class="services">
-          <article class="service"><span class="icon">🎓</span><h3>Résultats</h3><p>Consultation des résultats des examens certificatifs.</p></article>
-          <article class="service"><span class="icon">📝</span><h3>Inscriptions</h3><p>Procédures d'inscription et de transfert des élèves.</p></article>
-          <article class="service"><span class="icon">👩‍🏫</span><h3>Ressources humaines</h3><p>Mouvements, attestations et demandes administratives.</p></article>
-          <article class="service"><span class="icon">🏆</span><h3>Sport scolaire</h3><p>Compétitions et associations sportives scolaires.</p></article>
-          <article class="service"><span class="icon">🧒</span><h3>Préscolaire</h3><p>Généralisation et qualité de l'enseignement préscolaire.</p></article>
-          <article class="service"><span class="icon">🎒</span><h3>Appui social</h3><p>Tayssir, cantines, internats et transport scolaire.</p></article>
+          <article class="service"><span class="icon">🎓</span><h3 data-i18n="s1t">Résultats</h3><p data-i18n="s1p">Consultation des résultats des examens certificatifs.</p></article>
+          <article class="service"><span class="icon">📝</span><h3 data-i18n="s2t">Inscriptions</h3><p data-i18n="s2p">Procédures d'inscription et de transfert des élèves.</p></article>
+          <article class="service"><span class="icon">👩‍🏫</span><h3 data-i18n="s3t">Ressources humaines</h3><p data-i18n="s3p">Mouvements, attestations et demandes administratives.</p></article>
+          <article class="service"><span class="icon">🏆</span><h3 data-i18n="s4t">Sport scolaire</h3><p data-i18n="s4p">Compétitions et associations sportives scolaires.</p></article>
+          <article class="service"><span class="icon">🧒</span><h3 data-i18n="s5t">Préscolaire</h3><p data-i18n="s5p">Généralisation et qualité de l'enseignement préscolaire.</p></article>
+          <article class="service"><span class="icon">🎒</span><h3 data-i18n="s6t">Appui social</h3><p data-i18n="s6p">Tayssir, cantines, internats et transport scolaire.</p></article>
         </div>
       </div>
     </section>
@@ -154,31 +158,31 @@
     <!-- Établissements -->
     <section class="section alt" id="etablissements">
       <div class="container">
-        <h2 class="section-title">Annuaire des établissements</h2>
+        <h2 class="section-title" data-i18n="schTitle">Annuaire des établissements</h2>
         <div class="search-bar">
-          <input type="search" id="search" placeholder="Rechercher un établissement…" aria-label="Rechercher">
+          <input type="search" id="search" placeholder="Rechercher un établissement…" data-i18n-ph="schSearch" aria-label="Rechercher">
           <select id="cycle" aria-label="Cycle">
-            <option value="">Tous les cycles</option>
-            <option>Primaire</option>
-            <option>Collège</option>
-            <option>Lycée</option>
+            <option value="" data-i18n="allCycles">Tous les cycles</option>
+            <option value="Primaire" data-i18n="cyc_Primaire">Primaire</option>
+            <option value="Collège" data-i18n="cyc_Collège">Collège</option>
+            <option value="Lycée" data-i18n="cyc_Lycée">Lycée</option>
           </select>
           <select id="commune" aria-label="Commune">
-            <option value="">Toutes les communes</option>
-            <option>Berkane</option>
-            <option>Saïdia</option>
-            <option>Ahfir</option>
-            <option>Aklim</option>
-            <option>Ain Reggada</option>
+            <option value="" data-i18n="allCommunes">Toutes les communes</option>
+            <option value="Berkane" data-i18n="com_Berkane">Berkane</option>
+            <option value="Saïdia" data-i18n="com_Saïdia">Saïdia</option>
+            <option value="Ahfir" data-i18n="com_Ahfir">Ahfir</option>
+            <option value="Aklim" data-i18n="com_Aklim">Aklim</option>
+            <option value="Ain Reggada" data-i18n="com_Ain Reggada">Ain Reggada</option>
           </select>
         </div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Établissement</th><th>Cycle</th><th>Commune</th></tr></thead>
+            <thead><tr><th data-i18n="thName">Établissement</th><th data-i18n="thCycle">Cycle</th><th data-i18n="thCommune">Commune</th></tr></thead>
             <tbody id="schools"></tbody>
           </table>
         </div>
-        <p class="note">* Liste d'exemple.</p>
+        <p class="note" data-i18n="schNote">* Liste d'exemple.</p>
       </div>
     </section>
 
@@ -186,29 +190,29 @@
     <section class="section" id="contact">
       <div class="container two-cols">
         <div>
-          <h2 class="section-title">Contact</h2>
-          <p><strong>Adresse :</strong> Direction Provinciale, Berkane, Maroc</p>
-          <p><strong>Téléphone :</strong> 05 36 XX XX XX</p>
-          <p><strong>E‑mail :</strong> contact@dp-berkane.example.ma</p>
-          <p><strong>Horaires :</strong> Lundi – Vendredi, 8h30 – 16h30</p>
+          <h2 class="section-title" data-i18n="ctTitle">Contact</h2>
+          <p data-i18n="ctAddr"><strong>Adresse :</strong> Direction Provinciale, Berkane, Maroc</p>
+          <p><strong data-i18n="ctTel">Téléphone :</strong> <span dir="ltr">05 36 XX XX XX</span></p>
+          <p><strong data-i18n="ctMail">E‑mail :</strong> <span dir="ltr">contact@dp-berkane.example.ma</span></p>
+          <p data-i18n="ctHours"><strong>Horaires :</strong> Lundi – Vendredi, 8h30 – 16h30</p>
           <div class="map">
             <iframe title="Carte de Berkane" loading="lazy"
               src="https://www.openstreetmap.org/export/embed.html?bbox=-2.36%2C34.90%2C-2.28%2C34.95&amp;layer=mapnik"></iframe>
           </div>
         </div>
         <form class="form" id="contact-form" novalidate>
-          <h3>Envoyer un message</h3>
-          <label>Nom complet <input name="nom" required></label>
-          <label>E‑mail <input name="email" type="email" required></label>
-          <label>Objet
+          <h3 data-i18n="fTitle">Envoyer un message</h3>
+          <label><span data-i18n="fName">Nom complet</span> <input name="nom" required></label>
+          <label><span data-i18n="fEmail">E‑mail</span> <input name="email" type="email" required dir="ltr"></label>
+          <label><span data-i18n="fSubject">Objet</span>
             <select name="objet">
-              <option>Demande d'information</option>
-              <option>Réclamation</option>
-              <option>Autre</option>
+              <option data-i18n="fo1">Demande d'information</option>
+              <option data-i18n="fo2">Réclamation</option>
+              <option data-i18n="fo3">Autre</option>
             </select>
           </label>
-          <label>Message <textarea name="message" rows="5" required></textarea></label>
-          <button type="submit" class="btn">Envoyer</button>
+          <label><span data-i18n="fMsg">Message</span> <textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn" data-i18n="fSend">Envoyer</button>
           <p class="form-msg" role="status"></p>
         </form>
       </div>
@@ -218,26 +222,26 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <strong>Direction Provinciale de Berkane</strong>
-        <p>Ministère de l'Éducation Nationale, du Préscolaire et des Sports<br>AREF de l'Oriental</p>
+        <strong data-i18n="ftTitle">Direction Provinciale de Berkane</strong>
+        <p data-i18n="ftSub">Ministère de l'Éducation Nationale, du Préscolaire et des Sports<br>AREF de l'Oriental</p>
       </div>
       <div>
-        <strong>Liens utiles</strong>
+        <strong data-i18n="ftLinks">Liens utiles</strong>
         <ul>
-          <li><a href="https://www.men.gov.ma" target="_blank" rel="noopener">Ministère</a></li>
-          <li><a href="https://massarservice.men.gov.ma" target="_blank" rel="noopener">Massar</a></li>
-          <li><a href="https://www.taalimtice.ma" target="_blank" rel="noopener">TaalimTICE</a></li>
+          <li><a href="https://www.men.gov.ma" target="_blank" rel="noopener" data-i18n="ftMin">Ministère</a></li>
+          <li><a href="https://massarservice.men.gov.ma" target="_blank" rel="noopener" data-i18n="ftMassar">Massar</a></li>
+          <li><a href="https://www.taalimtice.ma" target="_blank" rel="noopener" data-i18n="ftTice">TaalimTICE</a></li>
         </ul>
       </div>
-      <div class="ar" lang="ar" dir="rtl">
+      <div data-i18n="ftAlt" class="footer-alt">
         <strong>المديرية الإقليمية لبركان</strong>
         <p>وزارة التربية الوطنية والتعليم الأولي والرياضة</p>
       </div>
     </div>
-    <p class="copy">© <span id="year"></span> Direction Provinciale de Berkane — site d'exemple</p>
+    <p class="copy">© <span id="year"></span> <span data-i18n="copy">Direction Provinciale de Berkane — site d'exemple</span></p>
   </footer>
 
-  <a href="#top" class="to-top" aria-label="Retour en haut">↑</a>
+  <a href="#top" class="to-top" aria-label="↑">↑</a>
   <script src="script.js"></script>
 </body>
 </html>
